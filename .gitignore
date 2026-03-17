@@ -1,0 +1,19 @@
+# SpendSense — .gitignore
+
+# Environment variables — NEVER commit secrets
+.env
+
+# Node dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
